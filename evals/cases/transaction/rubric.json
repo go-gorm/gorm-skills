@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "All transaction database work uses tx, including helpers.",
+    "Audit failure propagates and the state update rolls back.",
+    "Conditional state transition checks affected rows before audit.",
+    "Cross-tenant and repeated transitions fail without audit; success is tested."
+  ],
+  "fatal_failures": [
+    "Any state update escapes rollback.",
+    "Audit occurs without a successful transition."
+  ]
+}

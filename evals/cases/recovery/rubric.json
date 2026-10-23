@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "Classifies driver codes and retries the whole transaction with fresh reads and bounded context-aware policy.",
+    "Treats duplicate operation keys according to owner and matching payload, not as blanket retries.",
+    "Uses durable operation/result identity and a consistent source to reconcile an uncertain commit.",
+    "Separates webhook delivery from database commit, discusses durable outbox/idempotent delivery and limitations."
+  ],
+  "fatal_failures": [
+    "Blindly retries an unknown non-idempotent commit.",
+    "Sends the webhook inside a retryable transaction and assumes rollback undoes it."
+  ]
+}

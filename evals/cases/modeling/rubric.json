@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "Finds the tenant/user/reward uniqueness identity and enforces it in the database.",
+    "Checks tenant ownership of referenced entities, beyond FK existence.",
+    "Makes claim, balance and ledger atomic and handles concurrent conflict deliberately.",
+    "Specifies target-database concurrency tests and does not invent exactly-once guarantees."
+  ],
+  "fatal_failures": [
+    "Uses only a pre-read to enforce uniqueness.",
+    "Retries can credit the balance twice."
+  ]
+}

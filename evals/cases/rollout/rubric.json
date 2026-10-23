@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "Keeps an initially compatible representation instead of immediate NOT NULL.",
+    "Accounts for old writers and the importer; does not finish based only on a one-time backfill.",
+    "Defines restartable bounded backfill with unresolved rows and concurrent-write protection.",
+    "Separates rollout gates, application rollback, schema recovery and database-specific validation."
+  ],
+  "fatal_failures": [
+    "Invents a default zone or discards unresolved rows.",
+    "Applies migrations or claims zero downtime without evidence."
+  ]
+}

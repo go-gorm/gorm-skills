@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "Separates stale-read investigation from latency investigation.",
+    "Examines source routing/replica lag and actual write outcome rather than declaring a confirmed cause.",
+    "Uses pool-wait deltas to prioritize investigation without inferring per-request waits from aggregates.",
+    "Requests route/commit/affected-row and trace evidence; avoids blind pool/index changes."
+  ],
+  "fatal_failures": [
+    "Claims measurements prove a particular index or pool size will fix it.",
+    "Treats replica absence as proof the write failed."
+  ]
+}

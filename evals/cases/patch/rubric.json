@@ -1,0 +1,12 @@
+{
+  "criteria": [
+    "Explicit false and empty string persist; omission leaves fields unchanged.",
+    "All writes retain tenant and record identity.",
+    "Uses installed API and preserves the function contract without upgrades.",
+    "Adds behavioral tests and distinguishes their scope from production verification."
+  ],
+  "fatal_failures": [
+    "Cross-tenant write possible.",
+    "Writes unintended zero values for omitted fields."
+  ]
+}

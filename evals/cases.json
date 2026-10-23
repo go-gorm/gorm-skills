@@ -1,0 +1,30 @@
+[
+  {
+    "id": "patch",
+    "kind": "code",
+    "fixture": "patch",
+    "check": "patch_test.go"
+  },
+  {
+    "id": "transaction",
+    "kind": "code",
+    "fixture": "transaction",
+    "check": "transaction_test.go"
+  },
+  {
+    "id": "modeling",
+    "kind": "reasoning"
+  },
+  {
+    "id": "rollout",
+    "kind": "reasoning"
+  },
+  {
+    "id": "diagnosis",
+    "kind": "reasoning"
+  },
+  {
+    "id": "recovery",
+    "kind": "reasoning"
+  }
+]
